@@ -1,5 +1,11 @@
 # GitClass - Repositorio de Colaboradores Duoc UC
 
+![React](https://img.shields.io/badge/React-19-61DAFB?style=flat&logo=react&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=flat&logo=vite&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-CI%2FCD-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-Tests-6E9F18?style=flat&logo=vitest&logoColor=white)
+![Render](https://img.shields.io/badge/Render-Deploy-46E3B7?style=flat&logo=render&logoColor=black)
+
 🔗 **Sitio Web en Vivo:** [https://fullstack-gitclass.onrender.com](https://fullstack-gitclass.onrender.com)
 
 Este proyecto es una aplicación React (scaffolded con Vite) para la materia **Desarrollo FullStack III**, específicamente para la clase de **Estrategias de Branching y Gestión de Componentes** en Duoc UC. Su propósito es enseñar el flujo de trabajo colaborativo usando Git (Manejo de Ramas, Pull Requests, y CI/CD).
